@@ -4,7 +4,7 @@ The Dynamic Data Selection feature of the dashboard allows users to select and v
 
 ### Implementation Details
 
-### * Data Type Selection
+### * * Data Type Selection
 
 Dropdown Menu for Data Type: Users can select the type of data they wish to view through a dropdown menu implemented elsewhere in your UI. Upon selection, this interacts with the Home component, specifically updating the selectedDataType prop, which triggers a refresh of the charts to display the selected data.
 
