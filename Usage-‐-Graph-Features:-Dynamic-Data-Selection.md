@@ -4,7 +4,7 @@ The Dynamic Data Selection feature of the dashboard allows users to select and v
 
 ### Implementation Details
 
-### * * Data Type Selection
+### 1. Data Type Selection
 
 Dropdown Menu for Data Type: Users can select the type of data they wish to view through a dropdown menu implemented elsewhere in your UI. Upon selection, this interacts with the Home component, specifically updating the selectedDataType prop, which triggers a refresh of the charts to display the selected data.
 
@@ -17,7 +17,8 @@ The functionality to update the charts based on data type selection is encapsula
 <img width="820" alt="Screenshot 2024-04-25 at 11 44 55 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/a8fcea38-ede9-43a8-bdcb-e4af36571fd8">
 
 
-### * Multiple Data Type Viewing
+
+### 2. Multiple Data Type Viewing
 
 Handling Multiple Selections: When multiple data types are selected (indicated by selectedDataTypes array), the dashboard can display combined data on the charts. This feature supports comparative analysis across different datasets, enabling users to identify patterns or discrepancies between data types.
 
