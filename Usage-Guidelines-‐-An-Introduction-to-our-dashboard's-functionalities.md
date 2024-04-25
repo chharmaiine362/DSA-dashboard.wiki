@@ -1,9 +1,9 @@
 GitHub Wiki Page for React Dashboard
 Overview
-This Wiki page serves as a guide to the functionalities and features of the interactive dashboard built using React and ApexCharts. The dashboard provides visual insights into data through customizable graphs that users can interact with to explore different datasets over various time ranges.
+This Wiki page serves as a guide to the functionalities and features of the interactive dashboard built using React and ApexCharts. The dashboard provides visual insights into data through customisable graphs that users can interact with to explore different datasets over various time ranges.
 
 Getting Started
-The dashboard is located on the homepage of our application and can be accessed directly through the main navigation bar. It offers multiple interactive chart types, including bar and line charts, to provide a comprehensive view of the data.
+The dashboard is actually located within the homepage of our app and can be reached directly via the main navigation bar. It offers different types of interactive charts: bars, lines, to display your data the best way possible. We initialised our dashboard with the initial idea of using a chart to show market comparisons.
 
 Dashboard Features
 1. Dynamic Data Selection
@@ -11,8 +11,34 @@ Data Type Selection: Users can select the type of data they wish to view through
 Multiple Data Type Viewing: Users can select multiple data types to view combined data on the charts. This feature is particularly useful for comparative analysis across different datasets.
 
 2. Customisable Time Range
-Interactive Time Range Slider: Located at the top of the chart area, the slider allows users to adjust the range of data displayed on the charts. Moving the slider automatically updates the charts to reflect data from the selected time frame.
-Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis.
+Located at the top of the chart area, the interactive time range slider is a crucial feature on the dashboard that allows users to dynamically adjust the range of data displayed on the charts. This functionality provides a flexible way to view data over different periods, from short-term trends to multi-year analyses.
+Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis through the slice function where we could adjust the data range.
+
+Implementation Details
+The slider is implemented using an HTML <input> element of type range, which is styled and positioned at the top of the chart area for easy access. The slider's values are configurable, currently set to range from 1 to 25, representing the time span in years, months, or any other unit relevant to the displayed data.
+
+**Code Explanation**
+Here's how the time range slider is integrated into the React component and interacts with the chart data:
+
+<input
+    type="range"
+    id="timeRange"
+    min="1"
+    max="25"
+    defaultValue="25"
+    onChange={handleRangeChange}
+/>
+
+HTML Input Element: The input of type range creates the slider.
+Range Values: The min and max attributes define the slider's range from 1 to 25. These values can be adjusted based on the dataset's context or requirements.
+Default Value: The defaultValue is set to 25, initializing the slider at the maximum range.
+Event Handling: The onChange attribute is linked to the handleRangeChange function, which updates the chart data as the slider value changes.
+
+**Function handleRangeChange**
+This function captures the slider's value, which represents the selected time range, and updates the chart's state accordingly:
+<img width="536" alt="Screenshot 2024-04-25 at 11 36 26 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/2c64917a-b9cc-4174-afcd-d6d76011f6b5">
+Updating Axis Categories: The xaxis.categories is updated to reflect only the portion of years up to the selected range using the slice function on the jsonData.years array.
+Updating Data Series: Each series' data is similarly updated to display only values up to the selected range, ensuring that the charts dynamically reflect changes and present relevant data visualisations.
 
 3. Chart Customisations
 Colour Schemes: The charts feature vibrant colour schemes that are automatically adjusted based on the selected data types. Default colours include shades of pink, blue, yellow, and green to show contrasting differences.
@@ -20,8 +46,8 @@ X-axis and Y-axis Customisation: Axis labels are styled with white text for clar
 Legend Customisation: Legends are interactive and positioned at the bottom of the charts. They include colour-filled markers that match the corresponding data series on the charts.
 
 4. Responsive Layout
-Flexible Chart Container: Charts are housed within a responsive container that adjusts to different screen sizes, ensuring an optimal viewing experience on both desktop and mobile devices.
-Column Layout: The dashboard uses a column layout to organise charts neatly, allowing for side-by-side comparisons of different chart types.
+Flexible Chart Container: Charts are housed within a responsive container that adjusts to different screen sizes, ensuring an optimal viewing experience.
+Column Layout: We adopted a column layout that accurately arranges charts to enable users to draw comparisons between different types of charts side by side.
 
 Example Usage:
 // Render a line chart with data for 'DataType1'
