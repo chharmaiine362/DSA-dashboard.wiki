@@ -6,7 +6,7 @@
 
 The FAQ page is accessible via a dedicated link in the sidebar navigation of the application. This setup ensures that users can quickly find the FAQ section from anywhere within the app.
 
-##### Code Implementation
+**Code Implementation**
 The sidebar includes a link to the FAQ page, marked with an archive icon for easy recognition. Here is the relevant snippet from the `Sidebar` component:
 
 ```jsx
@@ -37,7 +37,7 @@ Icon: An archive icon (BsFillArchiveFill) visually represents the FAQ section.
 **Accordion Components**
 The FAQ page uses the Material-UI Accordion components to organize and display the list of frequently asked questions in a collapsible format. This allows users to expand and collapse questions to view answers as needed.
 
-##### Code Implementation
+**Code Implementation**
 The FAQ page is built using several Material-UI components to create a series of expandable lists. 
 ```jsx
 import React from 'react';
