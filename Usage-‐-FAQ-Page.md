@@ -39,8 +39,7 @@ The FAQ page uses the Material-UI Accordion components to organize and display t
 
 ##### Code Implementation
 The FAQ page is built using several Material-UI components to create a series of expandable lists. 
-```
-jsx
+```jsx
 import React from 'react';
 import Box from "@mui/material/Box";
 import Accordion from "@mui/material/Accordion";
