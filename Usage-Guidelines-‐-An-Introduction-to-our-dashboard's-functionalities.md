@@ -15,6 +15,7 @@ Multiple Data Type Viewing: Users can select multiple data types to view combine
 **2. Customisable Time Range**
 
 Located at the top of the chart area, the interactive time range slider is a crucial feature on the dashboard that allows users to dynamically adjust the range of data displayed on the charts. This functionality provides a flexible way to view data over different periods, from short-term trends to multi-year analyses.
+
 Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis through the slice function where we could adjust the data range.
 
 Implementation Details
