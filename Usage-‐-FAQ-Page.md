@@ -7,7 +7,8 @@
 The FAQ page is accessible via a dedicated link in the sidebar navigation of the application. This setup ensures that users can quickly find the FAQ section from anywhere within the app.
 
 **Code Implementation**
-The sidebar includes a link to the FAQ page, marked with an archive icon for easy recognition. Here is the relevant snippet from the `Sidebar` component:
+
+The sidebar includes a link to the FAQ page, marked with an archive icon for easy recognition. Attached below is the relevant code from the `Sidebar` component:
 
 ```jsx
 import { Link } from 'react-router-dom';
@@ -28,9 +29,9 @@ function Sidebar() {
 }
 
 ```
-Link Component: Uses React Router's Link component to provide a clickable navigation item.
+**Link Component:** Uses React Router's Link component to provide a clickable navigation item.
 
-Icon: An archive icon (BsFillArchiveFill) visually represents the FAQ section.
+**Icon:** An archive icon (BsFillArchiveFill) visually represents the FAQ section.
 
 ### FAQ Page Layout and Interaction
 
@@ -75,3 +76,36 @@ const FAQ = () => {
 **AccordionSummary:** Contains the question text and an expand/collapse icon.
 
 **AccordionDetails:** Holds the answer text, visible when the panel is expanded.
+
+### Styling Details
+The FAQ section is styled for clarity and ease of use, with distinctive colours to differentiate between the question headers and the answers for enhanced readability.
+
+**Code Implementation**
+
+Styling is applied directly within the Box component using the sx prop, targeting Material-UI's CSS classes and elements. The following code highlights the essential styling aspects:
+```jsx
+<Box sx={{
+    margin: '40px',
+    width: '150%', // Adjusted for full container width
+    '.MuiPaper-root': {
+        backgroundColor: '#658fb9', // Light blue background for accordion
+        color: 'white', // White text for visibility
+        boxShadow: 'none', // No shadows for a cleaner look
+        '&:not(:last-child)': {
+            marginBottom: '30px', // Space between items
+        },
+    },
+    '.MuiAccordionDetails-root': {
+        backgroundColor: '#405370', // Darker shade for details
+        color: 'white', // Text color
+    },
+    '.MuiAccordionSummary-root': {
+        borderBottom: '1px solid white', // Visual separation
+    },
+    '.MuiButtonBase-root': {
+        color: 'white', // Icon color
+    }
+}}>
+```
+**Colours and Margins:** Specific colours and margins are used to ensure the accordion elements are visually appealing and distinct.
+**Text and Background Colours:** Contrasting colours improve readability and user focus.
