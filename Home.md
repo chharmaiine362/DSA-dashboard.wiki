@@ -1,6 +1,11 @@
 Welcome to the DSA3101-dashboard wiki!
 
-This interactive dashboard is the culmination of strategic design and technical innovation aimed at providing Mount Faber Leisure Group(MFLG) with powerful insights into competitor pricing trends within Singapore's dynamic leisure and entertainment market.
+Background
+Over the past two decades, ticket prices have evolved significantly due to various factors, including inflation, increased operational costs, and changing consumer expectations. In the competitive landscape of attractions and leisure activities in Singapore, understanding market trends and pricing strategies of competitors of MFLG such as Singapore Zoo and Universal Studios Singapore (USS) is crucial. 
+
+Project Significance
+This project aims to provide Mount Faber Leisure Group (MFLG) with a strategic tool to analyse and benchmark ticket pricing against key competitors. By harnessing historical pricing data and employing predictive analytics, MFLG can make informed decisions on pricing strategies to maintain competitiveness and attract a larger visitor base.
+
 
 What Is the MFLG Dashboard?
 The MFLG Dashboard is a specialized tool developed to facilitate strategic decision-making by visualizing competitor pricing data through an intuitive interface. This tool enables MFLG to harness the power of data to stay competitive and make informed pricing decisions.
