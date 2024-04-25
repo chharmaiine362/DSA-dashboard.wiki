@@ -1,0 +1,13 @@
+Design Philosophy:
+Our design philosophy for the MFLG Competitor Price Analysis and Prediction Tool is anchored in the essential principle of clarity in data visualization, as emphasized in the “Storytelling with Data” lecture. We aimed to create a dashboard where users can easily navigate and interpret the data, focusing on simplifying the visual presentation to avoid overwhelming users with unnecessary details such as excessive decimals or elaborate decorations. This approach is evident in how we display ticket prices in whole numbers, enhancing readability and maintaining focus on the essential data narrative.
+
+Additionally, we utilized vibrant but non-overly saturated colors for our line and bar graphs to minimize distractions and enhance readability. We chose a consistent and restrained color palette to maintain visual clarity and help users quickly identify different categories of users and attractions. This deliberate use of color aligns with Cole Nussbaumer Knaflic’s data visualization framework, which supports effective storytelling by reducing cognitive load and maintaining consistency.
+
+Summary of User Feedback and Iterations
+Our dashboard has evolved through several iterations, each driven by user feedback and our commitment to delivering a user-friendly tool. The initial wireframes were designed to set a foundation that emphasized clarity and accessibility of data visualization capabilities. We introduced bar charts and line graphs to provide a comprehensive depiction of pricing data, which allowed users to quickly grasp market trends and benchmark against competitors.
+
+Feedback highlighted challenges such as the cumbersome manual data input and the clutter caused by an unregulated addition of search boxes. We addressed these issues by implementing dropdown lists for data entry and controlling the addition of new search boxes.
+
+In the second iteration, we built upon a robust template from 'https://github.com/ed-roh/react-admin-dashboard'. This base helped us refine features and customize the dashboard further. We enhanced the dashboard's interactivity and visual clarity by integrating a sidebar that added useful features like FAQ and Customer tabs, and streamlined the user interface.
+
+This iterative design process has been crucial in refining the dashboard to meet and exceed user expectations, enabling MFLG to make strategic decisions based on well-presented and actionable data insights.
