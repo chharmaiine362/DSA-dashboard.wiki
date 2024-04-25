@@ -17,6 +17,8 @@ Implementation Details
 
 Dropdown Menu for Data Type: Users can select the type of data they wish to view through a dropdown menu implemented elsewhere in your UI. Upon selection, this interacts with the Home component, specifically updating the selectedDataType prop, which triggers a refresh of the charts to display the selected data.
 
+<img width="275" alt="Screenshot 2024-04-26 at 12 05 43 AM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/f1ceb2c9-b530-4606-9051-e9a6c24ef1a6">
+
 Code Explanation:
 
 The functionality to update the charts based on data type selection is encapsulated within a React useEffect hook that listens for changes to selectedDataType.
