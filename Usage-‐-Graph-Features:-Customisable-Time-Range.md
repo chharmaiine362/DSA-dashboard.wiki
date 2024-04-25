@@ -1,4 +1,4 @@
-**Customisable Time Range**
+## **Customisable Time Range**
 
 Located at the top of the chart area, the interactive time range slider is a crucial feature on the dashboard that allows users to dynamically adjust the range of data displayed on the charts. This functionality provides a flexible way to view data over different periods, from short-term trends to multi-year analyses.
 
