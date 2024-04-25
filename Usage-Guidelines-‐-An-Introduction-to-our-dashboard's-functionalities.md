@@ -6,11 +6,13 @@ Getting Started
 The dashboard is actually located within the homepage of our app and can be reached directly via the main navigation bar. It offers different types of interactive charts: bars, lines, to display your data the best way possible. We initialised our dashboard with the initial idea of using a chart to show market comparisons.
 
 Dashboard Features
-1. Dynamic Data Selection
+**1. Dynamic Data Selection**
+
 Data Type Selection: Users can select the type of data they wish to view through a dropdown menu, which dynamically updates the charts to display the relevant information.
 Multiple Data Type Viewing: Users can select multiple data types to view combined data on the charts. This feature is particularly useful for comparative analysis across different datasets.
 
-2. Customisable Time Range
+**2. Customisable Time Range**
+
 Located at the top of the chart area, the interactive time range slider is a crucial feature on the dashboard that allows users to dynamically adjust the range of data displayed on the charts. This functionality provides a flexible way to view data over different periods, from short-term trends to multi-year analyses.
 Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis through the slice function where we could adjust the data range.
 
@@ -40,14 +42,17 @@ This function captures the slider's value, which represents the selected time ra
 <img width="536" alt="Screenshot 2024-04-25 at 11 36 26 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/2c64917a-b9cc-4174-afcd-d6d76011f6b5">
 
 Updating Axis Categories: The xaxis.categories is updated to reflect only the portion of years up to the selected range using the slice function on the jsonData.years array.
+
 Updating Data Series: Each series' data is similarly updated to display only values up to the selected range, ensuring that the charts dynamically reflect changes and present relevant data visualisations.
 
-3. Chart Customisations
+**3. Chart Customisations**
+
 Colour Schemes: The charts feature vibrant colour schemes that are automatically adjusted based on the selected data types. Default colours include shades of pink, blue, yellow, and green to show contrasting differences.
 X-axis and Y-axis Customisation: Axis labels are styled with white text for clarity against darker backgrounds, enhancing readability.
 Legend Customisation: Legends are interactive and positioned at the bottom of the charts. They include colour-filled markers that match the corresponding data series on the charts.
 
-4. Responsive Layout
+**4. Responsive Layout**
+
 Flexible Chart Container: Charts are housed within a responsive container that adjusts to different screen sizes, ensuring an optimal viewing experience.
 Column Layout: We adopted a column layout that accurately arranges charts to enable users to draw comparisons between different types of charts side by side.
 
