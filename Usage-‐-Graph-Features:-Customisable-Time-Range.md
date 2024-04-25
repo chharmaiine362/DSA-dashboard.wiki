@@ -10,14 +10,8 @@ The slider is implemented using an HTML <input> element of type range, which is 
 ### Code Explanation
 Here's how the time range slider is integrated into the React component and interacts with the chart data:
 
-<input
-    type="range"
-    id="timeRange"
-    min="1"
-    max="25"
-    defaultValue="25"
-    onChange={handleRangeChange}
-/>
+<img width="549" alt="Screenshot 2024-04-26 at 2 00 53 AM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/49a588b5-b77f-44dd-975a-7a7f54f1cc96">
+
 
 HTML Input Element: The input of type range creates the slider.
 Range Values: The min and max attributes define the slider's range from 1 to 25. These values can be adjusted based on the dataset's context or requirements.
