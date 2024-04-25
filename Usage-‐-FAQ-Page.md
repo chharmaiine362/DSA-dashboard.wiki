@@ -4,7 +4,6 @@
 
 #### Sidebar Navigation
 
-##### Description
 The FAQ page is accessible via a dedicated link in the sidebar navigation of the application. This setup ensures that users can quickly find the FAQ section from anywhere within the app.
 
 ##### Code Implementation
