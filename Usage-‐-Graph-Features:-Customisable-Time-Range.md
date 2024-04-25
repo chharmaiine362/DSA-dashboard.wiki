@@ -4,10 +4,10 @@ Located at the top of the chart area, the interactive time range slider is a cru
 
 Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis through the slice function where we could adjust the data range.
 
-Implementation Details
+### Implementation Details
 The slider is implemented using an HTML <input> element of type range, which is styled and positioned at the top of the chart area for easy access. The slider's values are configurable, currently set to range from 1 to 25, representing the time span in years, months, or any other unit relevant to the displayed data.
 
-**Code Explanation**
+### Code Explanation
 Here's how the time range slider is integrated into the React component and interacts with the chart data:
 
 <input
@@ -21,10 +21,11 @@ Here's how the time range slider is integrated into the React component and inte
 
 HTML Input Element: The input of type range creates the slider.
 Range Values: The min and max attributes define the slider's range from 1 to 25. These values can be adjusted based on the dataset's context or requirements.
+
 Default Value: The defaultValue is set to 25, initializing the slider at the maximum range.
 Event Handling: The onChange attribute is linked to the handleRangeChange function, which updates the chart data as the slider value changes.
 
-**Function handleRangeChange**
+### Function handleRangeChange
 This function captures the slider's value, which represents the selected time range, and updates the chart's state accordingly:
 
 <img width="536" alt="Screenshot 2024-04-25 at 11 36 26 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/2c64917a-b9cc-4174-afcd-d6d76011f6b5">
