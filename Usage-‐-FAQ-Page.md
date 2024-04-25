@@ -34,7 +34,7 @@ Icon: An archive icon (BsFillArchiveFill) visually represents the FAQ section.
 
 ### FAQ Page Layout and Interaction
 
-##### Accordion Components
+**Accordion Components**
 The FAQ page uses the Material-UI Accordion components to organize and display the list of frequently asked questions in a collapsible format. This allows users to expand and collapse questions to view answers as needed.
 
 ##### Code Implementation
@@ -70,3 +70,8 @@ const FAQ = () => {
     );
 };
 ```
+**Accordion:** Used to create individual collapsible panels for each question.
+
+**AccordionSummary:** Contains the question text and an expand/collapse icon.
+
+**AccordionDetails:** Holds the answer text, visible when the panel is expanded.
