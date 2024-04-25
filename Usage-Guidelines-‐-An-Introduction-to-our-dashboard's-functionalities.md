@@ -6,6 +6,7 @@ Getting Started
 The dashboard is actually located within the homepage of our app and can be reached directly via the main navigation bar. It offers different types of interactive charts: bars, lines, to display your data the best way possible. We initialised our dashboard with the initial idea of using a chart to show market comparisons.
 
 Dashboard Features
+
 **1. Dynamic Data Selection**
 
 Data Type Selection: Users can select the type of data they wish to view through a dropdown menu, which dynamically updates the charts to display the relevant information.
