@@ -50,14 +50,8 @@ The slider is implemented using an HTML <input> element of type range, which is 
 **Code Explanation**
 Here's how the time range slider is integrated into the React component and interacts with the chart data:
 
-<input
-    type="range"
-    id="timeRange"
-    min="1"
-    max="25"
-    defaultValue="25"
-    onChange={handleRangeChange}
-/>
+<img width="579" alt="Screenshot 2024-04-26 at 1 59 40 AM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/b76dadb9-d884-412d-82c0-6d79e6793ceb">
+
 
 HTML Input Element: The input of type range creates the slider.
 Range Values: The min and max attributes define the slider's range from 1 to 25. These values can be adjusted based on the dataset's context or requirements.
@@ -73,40 +67,5 @@ Updating Axis Categories: The xaxis.categories is updated to reflect only the po
 
 Updating Data Series: Each series' data is similarly updated to display only values up to the selected range, ensuring that the charts dynamically reflect changes and present relevant data visualisations.
 
-**3. Chart Customisations**
 
-Colour Schemes: The charts feature vibrant colour schemes that are automatically adjusted based on the selected data types. Default colours include shades of pink, blue, yellow, and green to show contrasting differences.
-
-<img width="1674" alt="Screenshot 2024-04-25 at 11 50 45 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/105d164a-e7a8-42fe-8055-4cce0c3b4f14">
-
-X-axis and Y-axis Customisation: Axis labels are styled with white text for clarity against darker backgrounds, enhancing readability.
-Legend Customisation: Legends are interactive and positioned at the bottom of the charts. They include colour-filled markers that match the corresponding data series on the charts.
-
-Legend Customisation: Legends on the charts are interactive and strategically positioned at the bottom. They feature colour-filled markers that correspond to the chart series, enhancing the user's ability to match data points with the legend.
-
-The configuration for the legend and its markers is as follows:
-
-<img width="753" alt="Screenshot 2024-04-25 at 11 54 43 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/784dec00-bd8c-486e-ae7f-93d6b5a130d3">
-
-
-**4. Responsive Layout**
-
-Flexible Chart Container: Charts are housed within a responsive container that adjusts to different screen sizes, ensuring an optimal viewing experience.
-
-Here's how the responsive chart container is defined in the React component:
-
-<img width="664" alt="Screenshot 2024-04-25 at 11 57 56 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/b94c5603-0111-4396-a6cc-65e2943550f5">
-
-Flexbox Container: The div with the class chart-container utilises CSS Flexbox (display: 'flex') with a flexDirection of 'column', which helps in stacking child elements vertically. This setup is inherently responsive, adjusting to the width of the parent container.
-
-Column Layout: We adopted a column layout that accurately arranges charts to enable users to draw comparisons between different types of charts side by side.
-
-Example Usage:
-// Render a line chart with data for 'DataType1'
-<Chart
-  options={state.chartOptions}
-  series={state.series}
-  type="line"
-  width="450"
-/>
 
