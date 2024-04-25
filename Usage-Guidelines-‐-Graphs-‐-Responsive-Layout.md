@@ -1,5 +1,4 @@
-Overview
-The dashboard is designed with a responsive layout to ensure it adapts to various device screens, providing an optimal viewing experience for all users. This section explains how the flexible chart container and column layout are implemented to enhance usability and accessibility.
+Overview: The dashboard is designed with a responsive layout to ensure it adapts to various device screens, providing an optimal viewing experience for all users. This section explains how the flexible chart container and column layout are implemented to enhance usability and accessibility.
 
 Implementation Details
 1. Flexible Chart Container
