@@ -1,4 +1,4 @@
-**Chart Customisations**
+## **Chart Customisations**
 
 Colour Schemes: The charts feature vibrant colour schemes that are automatically adjusted based on the selected data types. Default colours include shades of pink, blue, yellow, and green to show contrasting differences.
 
