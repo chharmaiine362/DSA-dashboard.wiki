@@ -23,6 +23,7 @@ The functionality to update the charts based on data type selection is encapsula
 
 <img width="820" alt="Screenshot 2024-04-25 at 11 44 55 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/a8fcea38-ede9-43a8-bdcb-e4af36571fd8">
 
+
 * Multiple Data Type Viewing
 
 Handling Multiple Selections: When multiple data types are selected (indicated by selectedDataTypes array), the dashboard can display combined data on the charts. This feature supports comparative analysis across different datasets, enabling users to identify patterns or discrepancies between data types.
@@ -73,12 +74,29 @@ Updating Data Series: Each series' data is similarly updated to display only val
 **3. Chart Customisations**
 
 Colour Schemes: The charts feature vibrant colour schemes that are automatically adjusted based on the selected data types. Default colours include shades of pink, blue, yellow, and green to show contrasting differences.
+
+<img width="1674" alt="Screenshot 2024-04-25 at 11 50 45 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/105d164a-e7a8-42fe-8055-4cce0c3b4f14">
+
 X-axis and Y-axis Customisation: Axis labels are styled with white text for clarity against darker backgrounds, enhancing readability.
 Legend Customisation: Legends are interactive and positioned at the bottom of the charts. They include colour-filled markers that match the corresponding data series on the charts.
+
+Legend Customisation: Legends on the charts are interactive and strategically positioned at the bottom. They feature colour-filled markers that correspond to the chart series, enhancing the user's ability to match data points with the legend.
+
+The configuration for the legend and its markers is as follows:
+
+<img width="753" alt="Screenshot 2024-04-25 at 11 54 43 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/784dec00-bd8c-486e-ae7f-93d6b5a130d3">
+
 
 **4. Responsive Layout**
 
 Flexible Chart Container: Charts are housed within a responsive container that adjusts to different screen sizes, ensuring an optimal viewing experience.
+
+Here's how the responsive chart container is defined in the React component:
+
+<img width="664" alt="Screenshot 2024-04-25 at 11 57 56 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/b94c5603-0111-4396-a6cc-65e2943550f5">
+
+Flexbox Container: The div with the class chart-container utilises CSS Flexbox (display: 'flex') with a flexDirection of 'column', which helps in stacking child elements vertically. This setup is inherently responsive, adjusting to the width of the parent container.
+
 Column Layout: We adopted a column layout that accurately arranges charts to enable users to draw comparisons between different types of charts side by side.
 
 Example Usage:
