@@ -26,3 +26,8 @@ function Sidebar() {
         </aside>
     );
 }
+
+
+Link Component: Uses React Router's Link component to provide a clickable navigation item.
+
+Icon: An archive icon (BsFillArchiveFill) visually represents the FAQ section.
