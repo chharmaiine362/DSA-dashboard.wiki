@@ -87,6 +87,9 @@ MYSQL_ROOT_PASSWORD is the password that you will be using for the MySQL root ac
 MYSQL_DATABASE is the names of the database that will be created on image startup.
 MYSQL_USER and MYSQL_PASSWORD are the user and password for you to be granted permission for database.
 **MYSQL_ROOT_PASSWORD:** root_password
-**MYSQL_DATABASE: **sg_attractions
+
+**MYSQL_DATABASE:** sg_attractions
+
 **MYSQL_USER:** user
+
 **MYSQL_PASSWORD:** password
