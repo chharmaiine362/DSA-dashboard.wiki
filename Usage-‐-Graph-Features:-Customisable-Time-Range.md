@@ -33,7 +33,31 @@ Event Handling: The onChange attribute is linked to the handleRangeChange functi
 ### Function handleRangeChange
 This function captures the slider's value, which represents the selected time range, and updates the chart's state accordingly:
 
-<img width="536" alt="Screenshot 2024-04-25 at 11 36 26 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/2c64917a-b9cc-4174-afcd-d6d76011f6b5">
+```jsx
+const handleRangeChange = (event) => {
+    const range = parseInt(event.target.value);
+    setState((prevState) => ({
+        ...prevState,
+        chartOptions: {
+            ...prevState.chartOptions,
+            xaxis: {
+                ...prevState.chartOptions.xaxis,
+                categories: jsonData.years.slice(0, range), // Adjust x-axis categories based on slider
+                labels: {
+                    show: true,
+                    style: {
+                        colors: '#263043'
+                    }
+                }
+            },
+        },
+        series: prevState.series.map((item) => ({
+            ...item,
+            data: item.originalData.slice(0, range), // Adjust data range for series
+        })),
+    }));
+};
+```
 
 Updating Axis Categories: The xaxis.categories is updated to reflect only the portion of years up to the selected range using the slice function on the jsonData.years array.
 
