@@ -2,11 +2,12 @@
 
 ### Accessing the FAQ Page
 
-#### Sidebar Navigation
+**Sidebar Navigation**
 
 The FAQ page is accessible via a dedicated link in the sidebar navigation of the application. This setup ensures that users can quickly find the FAQ section from anywhere within the app.
 
 <img width="251" alt="Screenshot 2024-04-26 at 2 28 49 AM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/dc67d9d9-5313-4505-a3c2-2d549da0feb9">
+
 
 
 **Code Implementation**
@@ -40,10 +41,11 @@ function Sidebar() {
 
 <img width="1680" alt="Screenshot 2024-04-26 at 2 29 24 AM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/596482b0-1da7-4261-8374-a3f924592918">
 
-**Accordion Components**
-The FAQ page uses the Material-UI Accordion components to properly organise and display frequently asked questions in a collapsible format. This allows users to expand and collapse questions to view answers as needed.
+### Accordion Components
+The FAQ page uses the Material-UI [Accordion components](https://mui.com/material-ui/react-accordion/) to properly organise and display frequently asked questions in a collapsible format. This allows users to expand and collapse questions to view answers as needed.
 
 **Code Implementation**
+
 The FAQ page is built using several Material-UI components to create a series of expandable lists. 
 ```jsx
 import React from 'react';
