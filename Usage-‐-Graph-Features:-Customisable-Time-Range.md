@@ -2,6 +2,8 @@
 
 Located at the top of the chart area, the interactive time range slider is a crucial feature on the dashboard that allows users to dynamically adjust the range of data displayed on the charts. This functionality provides a flexible way to view data over different periods, from short-term trends to multi-year analyses.
 
+<img width="1016" alt="Screenshot 2024-04-26 at 4 52 50 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/93031b11-971a-428a-b98f-d2663a24ea32">
+
 Range Selection: The slider supports a range from 1 to 25 (adjustable to your data's context), allowing for short-term to multi-year data analysis through the slice function where we could adjust the data range.
 
 ### Implementation Details
