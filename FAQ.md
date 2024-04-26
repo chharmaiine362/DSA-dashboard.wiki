@@ -1,7 +1,7 @@
 # FAQ section
 
 ## Technical questions
-### 1. How do I troubleshoot common errors during setup?
+### How do I troubleshoot common errors during setup?
 If you encounter errors during the setup process, ensure that you have followed all the steps outlined in the "Cloning the Repository" guide carefully. Check that your development environment meets the specified requirements, including the correct versions of dependencies 
 Additionally, consult the project's issue tracker on GitHub to see if others have encountered similar issues and if any solutions or workarounds have been provided.
 
