@@ -8,7 +8,7 @@ This page details the operations and management of the MySQL database service th
 
 This section guides you through the initial setup and deployment of the MySQL database within a Docker container.
 
-### ** Requirements**
+### Requirements
 
 - Docker and Docker Compose should be installed on your system.
 - Access to the project's repository containing the Dockerfiles and docker-compose.yml.
@@ -69,7 +69,7 @@ The columns together form the primary key for the Company Attraction Table, ensu
 
 <img width="627" alt="image" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158256485/33ec7883-11dd-493d-bb0d-fcc00e5d8fff">
 
-### ** Prices Table:**
+### **Prices Table:**
 
 This stores the pricing information for each attraction,characterised by the year and whether the price is for an adult or senior or not. It includes historical data from 2012 which we sourced online, as well as current prices.
 Data Columns: attraction_id,year,isAdult,price [Composite primary key]
