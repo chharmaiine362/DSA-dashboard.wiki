@@ -13,7 +13,7 @@ This section guides you through the initial setup and deployment of the MySQL da
 - Docker and Docker Compose should be installed on your system.
 - Access to the project's repository containing the Dockerfiles and docker-compose.yml.
 
-**### Deployment Steps**
+### **Deployment Steps**
 
 **Firstly,clone the repository:**
 You should ensure that you have the latest version of the project repository cloned to your local machine or server.
