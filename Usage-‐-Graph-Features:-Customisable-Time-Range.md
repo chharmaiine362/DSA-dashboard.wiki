@@ -22,7 +22,7 @@ Here's how the time range slider is integrated into the React component and inte
       defaultValue="25"
       onChange={handleRangeChange}
    />
-``
+```
 
 HTML Input Element: The input of type range creates the slider.
 Range Values: The min and max attributes define the slider's range from 1 to 25. These values can be adjusted based on the dataset's context or requirements.
