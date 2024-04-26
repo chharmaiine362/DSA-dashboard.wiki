@@ -14,16 +14,16 @@ The data flow within the backend services is integral for the application to fun
 
 ## Backup and Recovery
 
-**1. Backup Strategy: **
+**1. Backup Strategy:**
 
 Backups your MySQL database regularly to secure external storage.
 
-- Manual Backup using mysqldump
+- Manual Backup using mysqldump:
 `docker exec mysql_db mysqldump -u root -proot_password sg_attractions > backup_sg_attractions_$(date +%Y%m%d).sql`
 
-This will run mysqldump inside your MySQL container [mysql_db] and directs the output to a file on your host machine named with the current date. You can also directly copy the entire MySQL data directory (This is not recommended copying files while the database is running can lead to an inconsistent state.)
+This will run mysqldump inside your MySQL container [mysql_db] and directs the output to a file on your host machine named with the current date. You can also opt to copy the entire MySQL data directory instead (This is not recommended copying files while the database is running can lead to an inconsistent state.)
 
-- Automated Backup using DockerCompose
+- Automated Backup using DockerCompose:
 `services:
   backup:
     image: mysql:5.7
