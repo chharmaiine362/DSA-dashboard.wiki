@@ -4,4 +4,4 @@ Singapore boasts an array of over 60 captivating attractions ranging from Entert
 
 ## Data Collection
 
-Only current ticket prices are showcased on the official site of the attraction. Registries of ticket pricing history are absent from online repositories, compelling us to resort to alternative sources for data acquisition. Accordingly, we must harness insights from diverse platforms, including review forums and authoritative blogs
+Only current ticket prices are showcased on the official site of the attraction. Registries of ticket pricing history are absent from online repositories, compelling us to resort to alternative sources for data acquisition. Accordingly, we must harness insights from diverse platforms, including review forums and blogs.
