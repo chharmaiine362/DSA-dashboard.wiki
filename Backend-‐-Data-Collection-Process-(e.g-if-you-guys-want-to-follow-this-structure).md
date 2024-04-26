@@ -1,6 +1,6 @@
 ## Attraction Selection
 
-Singapore boasts an array of over 60 captivating attractions ranging from Entertainment, Nature, Adventure, and Heritage. For the Mount Faber Leisure Group, our focus lies on gathering data concerning the Cable Car Sky Pass. In pursuit of this objective, we have selected attractions renowned across Singapore or strategically positioned in close proximity to the Cable Car. Such astute curation ensures our discernment of attractions most likely to impact the demand for the Cable Car, thereby influencing ticket sales correspondingly.
+Singapore boasts an array of over 60 captivating attractions ranging from Entertainment, Nature, Adventure, and Heritage. For the Mount Faber Leisure Group, our focus lies on gathering data concerning the Cable Car Sky Pass. In pursuit of this objective, we have selected attractions renowned across Singapore or strategically positioned in close proximity to the Cable Car. This selection of attractions is most likely to impact the demand for the Cable Car, thereby influencing ticket sales correspondingly.
 
 ## Data Collection
 
