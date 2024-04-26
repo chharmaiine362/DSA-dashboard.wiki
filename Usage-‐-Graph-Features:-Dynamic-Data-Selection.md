@@ -17,19 +17,19 @@ The functionality to update the charts based on data type selection is encapsula
 ```jsx
 useEffect(() => {
     if (selectedDataType) {
-        const palette = ['#E91E63', '#FF9800', '#2196F3']; // color palette for the charts
+        const palette = ['#ff75d3', '#1bdbf5', '#f4e683', '#44ee77']; // colour palette for the charts
         const data = jsonData.data[selectedDataType]; // fetching data based on selected data type
 
         setState((prevState) => ({
             ...prevState,
             chartOptions: {
                 ...prevState.chartOptions,
-                colors: palette, // update chart colors based on the data type
+                colors: palette, // update chart colours based on the data type
             },
             series: data.map((country, index) => ({
                 name: country.name,
                 data: country.values,
-                color: palette[index % palette.length], // assign colors cyclically from the palette
+                color: palette[index % palette.length], // assign colours cyclically from the palette
             })),
         }));
     }
