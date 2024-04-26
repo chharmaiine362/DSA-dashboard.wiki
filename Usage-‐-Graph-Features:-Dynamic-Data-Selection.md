@@ -14,8 +14,27 @@ Dropdown Menu for Data Type: Users can select the type of data they wish to view
 
 The functionality to update the charts based on data type selection is encapsulated within a React useEffect hook that listens for changes to selectedDataType.
 
-<img width="820" alt="Screenshot 2024-04-25 at 11 44 55 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/a8fcea38-ede9-43a8-bdcb-e4af36571fd8">
+```jsx
+useEffect(() => {
+    if (selectedDataType) {
+        const palette = ['#E91E63', '#FF9800', '#2196F3']; // color palette for the charts
+        const data = jsonData.data[selectedDataType]; // fetching data based on selected data type
 
+        setState((prevState) => ({
+            ...prevState,
+            chartOptions: {
+                ...prevState.chartOptions,
+                colors: palette, // update chart colors based on the data type
+            },
+            series: data.map((country, index) => ({
+                name: country.name,
+                data: country.values,
+                color: palette[index % palette.length], // assign colors cyclically from the palette
+            })),
+        }));
+    }
+}, [selectedDataType]); // Dependency array includes selectedDataType to trigger updates
+```
 
 
 ### 2. Multiple Data Type Viewing
@@ -25,8 +44,29 @@ Handling Multiple Selections: When multiple data types are selected (indicated b
 ### Code Explanation:
 
 The following segment of the useEffect hook handles multiple data type selections:
+```jsx
+useEffect(() => {
+    if (selectedDataTypes.length > 0) {
+        const seriesData = selectedDataTypes.map((dataType, index) => {
+            const data = jsonData.data.find(item => item.name.toLowerCase().includes(dataType.toLowerCase()));
+            if (data) {
+                return {
+                    name: data.name,
+                    data: data.values,
+                    originalData: data.values // preserving original data for dynamic updates
+                };
+            } else {
+                return null;
+            }
+        }).filter(item => item !== null);
 
-<img width="852" alt="Screenshot 2024-04-25 at 11 46 28 PM" src="https://github.com/chharmaiine362/DSA-dashboard/assets/158123616/73b5e5ce-aa09-496f-bc0d-f67532616979">
+        setState(prevState => ({
+            ...prevState,
+            series: seriesData,
+        }));
+    }
+}, [selectedDataTypes]); // Dependency array includes selectedDataTypes to trigger updates
+```
 
 The Dynamic Data Selection feature enhances the dashboard's interactivity and user experience by allowing for flexible data visualisation choices. Users can easily switch between different data types or combine them for detailed comparative analyses.
 
