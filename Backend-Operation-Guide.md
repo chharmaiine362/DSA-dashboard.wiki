@@ -41,4 +41,4 @@ You can restore data from backups in case of data loss with backup storage.
 
 - Offsite Storage:
 
-For enhanced security, store your backups in an offsite location. You can use cloud storage services like AWS S3, Google Cloud Storage. Also test your backups to ensure they are working correctly by restoring a backup to a test environment to validate the restore process.
+You are recommended to store your backups in an offsite location using cloud storage services like AWS S3, Google Cloud Storage. Be reminded to test your backups consistently to ensure they are working correctly by restoring a backup to a test environment!
