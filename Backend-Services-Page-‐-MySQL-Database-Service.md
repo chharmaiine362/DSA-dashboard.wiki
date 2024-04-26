@@ -25,11 +25,11 @@ You should change into the directory containing the docker-compose.yml file.
 You should execute the following command ‘docker-compose up -d mysql_db’.
 You can verify that the Container is running by using ‘docker ps’ to ensure the MySQL container is set up and running without any kinds of errors.
 
-# ** Configuration Files**
+# Configuration Files
 
 ‘docker-compose.yml’ contains the service definition and environment variables.
 
-# ** Database Schema**
+# Database Schema
 
 
 The structure and data are all defined in init.sql.
